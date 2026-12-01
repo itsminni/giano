@@ -33,6 +33,11 @@ testpaths = ["tests"]
 [tool.pyright]
 extraPaths = ["src", "examples"]
 
+[tool.uv]
+# Keep the notebook dependency above the fixes for CVE-2026-126190,
+# CVE-2026-126191 and CVE-2026-126193 during lockfile refreshes.
+constraint-dependencies = ["soupsieve>=4.0.0"]
+
 [tool.ruff.lint]
 select = ["B", "E4", "E7", "E9", "F", "I", "S", "UP"]
 
