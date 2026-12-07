@@ -5,3 +5,4 @@ examples/dwd/evaluate*.py text eol=lf
 examples/dwd/sources.csv text eol=lf
 examples/swiss/evaluate.py text eol=lf
 uv.lock text eol=lf
+.github/scripts/*.sh text eol=lf

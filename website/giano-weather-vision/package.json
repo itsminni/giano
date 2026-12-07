@@ -50,6 +50,6 @@
   },
   "overrides": {
     "cross-spawn@^7": "^7.1.2",
-    "minimatch@^10": "^11.0.1"
+    "minimatch@^10": "^11.0.10"
   }
 }
